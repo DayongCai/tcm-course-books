@@ -1,0 +1,102 @@
+{
+  "schema": "tcm-books-release-manifest/1",
+  "series": "中医药 · 从零工程",
+  "totals": {
+    "volumes": 5,
+    "chapters": 2161,
+    "words": 37381368,
+    "epub": 5
+  },
+  "volumes": [
+    {
+      "name": "volume-1-sheng.epub",
+      "format": "epub",
+      "volume": 1,
+      "chapters": 814,
+      "words": 13740897,
+      "bytes": 16231859,
+      "sha256": "da744dd351a3bbebf8d8d61bbd97f57f3e930a85c1f7124171d39a9ced6f7439"
+    },
+    {
+      "name": "volume-1-sheng.pdf",
+      "format": "pdf",
+      "volume": 1,
+      "chapters": 814,
+      "words": 13740897,
+      "bytes": 33652934,
+      "sha256": "e4d761de2095ab4d37f70a883f4a488452fa22a2032cf7f108a9903da647087f"
+    },
+    {
+      "name": "volume-2-zhang.epub",
+      "format": "epub",
+      "volume": 2,
+      "chapters": 808,
+      "words": 12206397,
+      "bytes": 14268134,
+      "sha256": "0844bd943d4d1cb87358f2b76d00c5a32d65b634b31ffe288f23c99547388ce5"
+    },
+    {
+      "name": "volume-2-zhang.pdf",
+      "format": "pdf",
+      "volume": 2,
+      "chapters": 808,
+      "words": 12206397,
+      "bytes": 29937237,
+      "sha256": "d75f03daa2802567c532639f0326e4ff9b712e00e27f597d95277d3303a9d519"
+    },
+    {
+      "name": "volume-3-zhuang.epub",
+      "format": "epub",
+      "volume": 3,
+      "chapters": 409,
+      "words": 11197714,
+      "bytes": 12925152,
+      "sha256": "855848579cbfaaa8c8c8afe922b40f68cb313278dc8be30c00a35f2dd49ec171"
+    },
+    {
+      "name": "volume-3-zhuang.pdf",
+      "format": "pdf",
+      "volume": 3,
+      "chapters": 409,
+      "words": 11197714,
+      "bytes": 28435736,
+      "sha256": "73218acbdf67ecdf405fea4f8b7342956a5e1b9a28aaf02d3ee7c1a76402a95b"
+    },
+    {
+      "name": "volume-4-lao.epub",
+      "format": "epub",
+      "volume": 4,
+      "chapters": 54,
+      "words": 101841,
+      "bytes": 338827,
+      "sha256": "299cec1057f858fb448da2b47ffa5e68a7927c3a1d1cde77c651840c42af2034"
+    },
+    {
+      "name": "volume-4-lao.pdf",
+      "format": "pdf",
+      "volume": 4,
+      "chapters": 54,
+      "words": 101841,
+      "bytes": 668806,
+      "sha256": "b457b401ee80ce33fcf1f634137659798bb897820aec6b9dbda4f1f63344fc9c"
+    },
+    {
+      "name": "volume-5-yi.epub",
+      "format": "epub",
+      "volume": 5,
+      "chapters": 76,
+      "words": 134519,
+      "bytes": 404954,
+      "sha256": "9d55b4290c1bcf702f21ea86219fed33dacf0f4a4ed36f985ba485933eec7697"
+    },
+    {
+      "name": "volume-5-yi.pdf",
+      "format": "pdf",
+      "volume": 5,
+      "chapters": 76,
+      "words": 134519,
+      "bytes": 729960,
+      "sha256": "09eb2f6ccbe13da4444ecb8c638461725b071257a69d41278bf047a20d330871"
+    }
+  ]
+}
